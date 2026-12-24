@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#160b30">
+<title>ADICĂ! – Hub Căști (/casti)</title>
+<link rel="stylesheet" href="/common.css">
+<link rel="stylesheet" href="/casti.css">
+</head>
+<body>
+<div class="hub-app">
+  <header class="hub-header">
+    <div class="hub-logo">A<span class="yl">D</span>I<span class="yl">C</span>Ă! <span class="sub">HUB CĂȘTI</span></div>
+    <span id="conn-pill" class="hub-pill off">⏳ Se conectează…</span>
+  </header>
+
+  <main class="hub-main">
+    <section id="unlock-card" class="hub-card">
+      <h1>🎧 Pregătește căștile</h1>
+      <p>Apasă o singură dată butonul de mai jos pentru a debloca redarea automată audio în Chrome (recomandat pe Samsung S8 / telefon dedicat căștilor).</p>
+      <button type="button" id="btn-unlock" class="unlock-btn">🎧 Activează căștile (Audio)</button>
+      <p class="hint">Ține ecranul aprins cu volumul căștilor setat confortabil. La fiecare rundă <b>FREDONEAZĂ</b>, melodia va porni automat aici.</p>
+    </section>
+
+    <section class="hub-card status-card">
+      <div class="status-row">
+        <span>Stare audio:</span>
+        <b id="audio-state" class="st-wait">Neactivat</b>
+      </div>
+      <div class="status-row">
+        <span>Redare curentă:</span>
+        <b id="play-state" class="st-wait">În așteptare</b>
+      </div>
+      <div id="song-box" class="song-box" style="display:none">
+        <div class="song-lbl">🎵 MELODIA ACTIVĂ (FREDONEAZĂ)</div>
+        <div id="song-title" class="song-title">–</div>
+        <div id="song-artist" class="song-artist">–</div>
+      </div>
+      <div class="yt-box">
+        <div id="casti-yt"></div>
+      </div>
+      <div class="manual-row">
+        <button type="button" id="btn-play" class="mbtn green">▶ Redă</button>
+        <button type="button" id="btn-pause" class="mbtn">⏸ Pauză</button>
+        <button type="button" id="btn-restart" class="mbtn purple">↺ Refren</button>
+        <button type="button" id="btn-stop" class="mbtn red">■ Stop</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="adica-footer">
+    <span class="brand">Designed by Biggy</span>
+    <span class="sep">·</span>
+    <a href="/termeni" target="_blank" rel="noopener">Termeni</a>
+    <span class="sep">·</span>
+    <a href="/confidentialitate" target="_blank" rel="noopener">Confidențialitate</a>
+    <span class="sep">·</span>
+    <a href="/disclaimer" target="_blank" rel="noopener">Disclaimer</a>
+  </footer>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/casti.js"></script>
+</body>
+</html>

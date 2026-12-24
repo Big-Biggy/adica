@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADICĂ! – Arena distracției (TV)</title>
+<link rel="stylesheet" href="/common.css">
+<link rel="stylesheet" href="/tv.css">
+</head>
+<body>
+<div id="stage">
+  <!-- LOBBY: coperta landscape + coduri QR (/joc + /casti) -->
+  <section id="lobby" class="screen on">
+    <div class="lobby-cover"><img src="/img/coperta-landscape.png" alt="ADICĂ! – Arena distracției"></div>
+    <div class="lobby-side">
+      <div class="side-brand">A<span class="yl">D</span>I<span class="yl">C</span>Ă!</div>
+      <div class="side-sub">Arena distracției · „Amuză-te, nu fi pufi!”</div>
+
+      <div class="qr-grid">
+        <div class="qr-card main-qr">
+          <div class="qr-lbl">📱 JUCĂTORI (/joc)</div>
+          <div class="qr-box"><img id="qr" alt="Cod QR Jucători"></div>
+          <div class="url-line"><b id="phone-url">…</b></div>
+        </div>
+        <div class="qr-card casti-qr">
+          <div class="qr-lbl">🎧 HUB CĂȘTI (/casti)</div>
+          <div class="qr-box small"><img id="qr-casti" alt="Cod QR Hub Căști"></div>
+          <div class="url-line small"><b id="casti-url">…</b></div>
+        </div>
+      </div>
+
+      <div class="hub-row">
+        <span id="lobby-hub-status" class="hub-pill off">📱 Fără hub căști — audio pe telefon</span>
+      </div>
+
+      <div class="wifi-box" id="wifi-box" style="display:none"><span>Conectează-te la Wi-Fi:</span> <b id="wifi-name"></b></div>
+      <div class="ip-alt" id="ip-alt" style="display:none"><span id="ip-alt-list"></span><button type="button" id="ip-next" title="Tasta N">altă adresă (N)</button></div>
+
+      <div class="lobby-bottom">
+        <div class="lb-head"><b id="lobby-count">0 jucători</b><span id="lobby-hint">Scanați codul QR de pe telefon! Biggy (admin) face echipele și pornește jocul.</span></div>
+        <div id="lobby-players"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARENA: imaginea oficială 1920x1080 + HUD + pioni + sidebar -->
+  <section id="arena" class="screen">
+    <div id="board">
+      <img id="arena-img" src="/img/arena-48.png" alt="Arena ADICĂ!">
+      <div class="hdr-val" id="hv-scor"></div>
+      <div class="hdr-val" id="hv-tura"></div>
+      <div class="hdr-val" id="hv-timp"></div>
+      <div id="glows"></div>
+      <div id="tokens"></div>
+      <div id="draw-panel">
+        <div class="dp-head"><span class="dp-live">● LIVE</span><span id="dp-title">DESENEAZĂ</span><span id="dp-who"></span></div>
+        <div class="dp-canvas-wrap"><canvas id="dp-canvas" width="1000" height="1000"></canvas></div>
+      </div>
+    </div>
+    <div id="strip"></div>
+    <aside id="side">
+      <div id="side-hub"></div>
+      <div id="toti-banner">TOȚI JOACĂ!<small>Toate echipele pot ghici!</small></div>
+      <div id="side-teams"></div>
+      <div id="side-top"></div>
+      <div id="toasts"></div>
+    </aside>
+  </section>
+
+  <div id="popup"></div>
+  <div id="confetti"></div>
+
+  <footer id="footer" class="adica-footer">
+    <span class="brand">Designed by Biggy</span>
+    <span class="sep">·</span>
+    <a href="/termeni" target="_blank" rel="noopener">Termeni</a>
+    <span class="sep">·</span>
+    <a href="/confidentialitate" target="_blank" rel="noopener">Confidențialitate</a>
+    <span class="sep">·</span>
+    <a href="/disclaimer" target="_blank" rel="noopener">Disclaimer</a>
+  </footer>
+  <div id="conn">Se conectează la server…</div>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/common.js"></script>
+<script src="/tv.js"></script>
+</body>
+</html>

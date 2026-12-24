@@ -1,0 +1,24 @@
+@font-face{font-family:"Bangers";src:url("/cards/assets/fonts/Bangers-Regular.ttf") format("truetype");font-weight:400;font-display:block}
+@font-face{font-family:"Baloo 2";src:url("/cards/assets/fonts/Baloo2-VariableFont_wght.ttf") format("truetype");font-weight:400 800;font-display:block}
+@font-face{font-family:"Nunito";src:url("/cards/assets/fonts/Nunito-VariableFont_wght.ttf") format("truetype");font-weight:200 1000;font-display:block}
+:root{--yellow:#ffd60a;--red:#e8261f;--blue:#1f6bff;--green:#18b24a;--ink:#0b0a10;--purple:#2b1760;--bg:#160b30;--f-title:"Bangers","Impact",sans-serif;--f-ui:"Baloo 2","Nunito",sans-serif;--f-body:"Nunito","Baloo 2",sans-serif}
+*{box-sizing:border-box}
+.yl{color:var(--yellow)}
+.coin{--s:40px;display:inline-grid;place-items:center;width:var(--s);height:var(--s);border-radius:50%;flex:none;position:relative;
+  background-color:var(--c);
+  background-image:radial-gradient(circle at 32% 28%,rgba(255,255,255,.85) 0,rgba(255,255,255,.85) 6%,rgba(255,255,255,0) 28%),radial-gradient(circle at 50% 50%,rgba(0,0,0,0) 0,rgba(0,0,0,0) 57%,rgba(0,0,0,.32) 59%,rgba(0,0,0,.32) 65%,rgba(0,0,0,0) 67%);
+  box-shadow:0 0 0 calc(var(--s)*.06) #0b0a10,0 0 0 calc(var(--s)*.1) #fff6c8,0 0 0 calc(var(--s)*.14) #0b0a10,0 calc(var(--s)*.1) calc(var(--s)*.18) rgba(0,0,0,.55);
+  color:#fff;font-family:var(--f-title);font-size:calc(var(--s)*.5);line-height:1;letter-spacing:.02em;text-shadow:0 2px 0 rgba(0,0,0,.55),0 0 3px rgba(0,0,0,.6)}
+.coin-light{color:#14110a;text-shadow:0 1px 0 rgba(255,255,255,.6)}
+.coin-in{transform:translateY(2%);white-space:nowrap}
+.mode-badge{display:inline-flex;align-items:center;gap:.4em;background:var(--m);color:#fff;border:3px solid #0b0a10;border-radius:12px;padding:.15em .6em .15em .2em;font-family:var(--f-title);letter-spacing:.04em;box-shadow:3px 3px 0 #0b0a10;transform:rotate(-1.5deg)}
+.mode-badge img{height:1.8em;width:1.8em;object-fit:cover;border-radius:8px;border:2px solid #0b0a10;background:#fff}
+.mode-badge b{font-weight:400;font-size:1.15em;text-shadow:2px 2px 0 #0b0a10}
+.hub-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-family:var(--f-ui);font-weight:700;font-size:13px;border:2px solid rgba(255,255,255,.18);background:rgba(15,10,32,.75);color:#e2dcf5}
+.hub-pill.ok{background:rgba(24,178,74,.2);border-color:#26d463;color:#b8ffd0}
+.hub-pill.off{background:rgba(255,214,10,.12);border-color:rgba(255,214,10,.45);color:#ffe899}
+.adica-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;padding:8px 14px;font-family:var(--f-ui);font-size:12px;color:rgba(255,255,255,.72);background:rgba(11,10,16,.72);border-top:1px solid rgba(255,255,255,.1)}
+.adica-footer .brand{color:var(--yellow);font-weight:800;font-style:italic;letter-spacing:.02em}
+.adica-footer a{color:rgba(255,255,255,.8);text-decoration:none;font-weight:600}
+.adica-footer a:hover{color:var(--yellow);text-decoration:underline}
+.adica-footer .sep{opacity:.4}

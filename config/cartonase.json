@@ -1,0 +1,5702 @@
+[
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M001",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "„La ciorba asta îi mai trebuie sare. Multă sare!”",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M002",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Mr. Bean",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M003",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "007 – James Bond",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M004",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Charlie Chaplin",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M005",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Marilyn Monroe",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M006",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un arbitru care fluieră autogol.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M007",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Terminatorul când pleacă din cameră.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M008",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "O telecomandă care controlează oamenii.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M009",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un turist care se teme de liniile de tramvai.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M010",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Bucătar cu sare grunjoasă.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M011",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un prezentator TV care a uitat numele invitatului.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M012",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un portar care apără un penalty cu fața.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M013",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Cub de sare.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M014",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Cub de zahăr.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M015",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "O găină pe o scenă.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M016",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Cub de gheață.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M017",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Judecător.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M018",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Coșar.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M019",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Miner.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M020",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Conducător de tren.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M021",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Cântăreț la trombon.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M022",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Roată de rezervă.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M023",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Pompă manuală de umflat mingea.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M024",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "VAR-ul după gol",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M025",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Arbitru adormit",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M026",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Atacant care ratează poarta goală",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M027",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Vedetă la paparazzi",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M028",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Influencer fără internet",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M029",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Milionar la reducere",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M030",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un pinguin la discotecă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M031",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Struț la dentist",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M032",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Elefant la balet",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M033",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un prezentator care scapă microfonul",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M034",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Invitat care adoarme",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M035",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Cameraman care râde",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M036",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Gândac de bălegar la sală",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M037",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Furnică la haltere",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M038",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Elefant la cântar",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M039",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Janet Jackson la reuniune",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M040",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Stevie Wonder la karaoke",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M041",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Samuel L. Jackson la spovedanie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M042",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un șarpe la ortoped",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M043",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un melc la maraton",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M044",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un pește la pescuit",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M045",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un bărbat cu ego XXL",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M046",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "O femeie cu răbdare XS",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M047",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un macho cu scuze",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M048",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un căluț de mare la maternitate",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M049",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un tată la ecografie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M050",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un medic surprins",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M051",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un urs la dentist",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M052",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "O girafă la ORL",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M053",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un elefant la oftalmolog",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M054",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "O vedetă fără filtru",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M055",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Influencer la sală",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M056",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Paparazzi în baie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M057",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un fotbalist care se aruncă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M058",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un boxer care dansează",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M059",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un comentator fără glas",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M060",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un vampir la donare de sânge",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M061",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un zombie la sală",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M062",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un clovn la interviu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M063",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un mim la telefon",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M064",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un magician fără iepure",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M065",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un influencer la coadă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M066",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Vedetă la ghișeu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M067",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Milionar fără card",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M068",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un cocoș la operă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M069",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Găină la machiaj",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M070",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Curcan la concurs de frumusețe",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M071",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un tată la naștere",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M072",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "O mamă la ședința cu părinții",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M073",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Copilul care știe tot",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M074",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un arbitru la șah",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M075",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un boxer la balet",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M076",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un wrestler la bibliotecă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M077",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un om care mănâncă colivă din palmă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M078",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un popă la cofetărie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M079",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un bucătar la priveghi",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M080",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "O vedetă la spovedanie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M081",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un politician la detectorul de minciuni",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M082",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un prezentator fără prompter",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M083",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un struț care se ascunde",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M084",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Un raton hoț",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M085",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "O vulpe prinsă cu găina",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M086",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Ghemuiri cu public",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M087",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Antrenor entuziast",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M088",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Bărbat care își umflă bicepșii",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M089",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Vecin la vizor",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M090",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Țeavă lovită cu lingura",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M091",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Salut stânjenit pe scară",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M092",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Ivan Turbincă la poarta raiului",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M093",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Dănilă Prepeleac cu sacul",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M094",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Capra cu trei iezi",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M095",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Păcală păcălit",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M096",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Tândală care încurcă lucrurile",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M097",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Păcală cu o cutie pe cap",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M098",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Cenușăreasa care pierde pantoful",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M099",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Frumoasa din pădurea adormită",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M100",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Aladdin cu covorul",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M101",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Jucător care cade în careu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M102",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Gol de la mijlocul terenului",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M103",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Portar care salvează în ultimul minut",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M104",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Prezentator de știri cu o gafă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M105",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Concurent la Chefi la cuțite",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M106",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Invitat de talk-show care se ceartă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M107",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Mătușa trimite poze din greșeală",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M108",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Bunica scrie cu majuscule",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M109",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Mama care nu știe să oprească sunetul",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M110",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Ouă ciocnite",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M111",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Miel pe masă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M112",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Vecina cu cozonac în ușă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M113",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Țăran la oraș",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M114",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Orășean la țară",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M115",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Ciobanul cu turma",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M116",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Cafea fierbinte pe cămașă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M117",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Dimineața la prima cafea",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M118",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Mic dejun în pat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M119",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Baschetbalist care dă coș de trei puncte",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M120",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Rugbist în noroi",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M121",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Handbalist care trage la poartă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M122",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Săritură cu schiurile și aterizare pe burtă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M123",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Patinator care cade în fund",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M124",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Snowboard în pantă abruptă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M125",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "„A fost uite-atâta!”",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M126",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Vânător care mimează pasărea",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M127",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Pescar care trage din greu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M128",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "John Travolta cu mișcări de șold",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M129",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Sandy care se transformă în piele",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M130",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Cursă cu mașini",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M131",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Antrenament cu carne atârnată",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M132",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Strigat „Adriaaan!”",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M133",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Alergat pe scări cu mâinile în sus",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M134",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Pirat cu picior de lemn la dans",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M135",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Mers legănat de pirat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M136",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Pirat cu papagal pe umăr",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M137",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Superman care se schimbă în cabina telefonică",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M138",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Zbor peste oraș cu pumnul în față",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M139",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Lois Lane salvată din cădere",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M140",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Strigătul lui Tarzan",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M141",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Jane încercând să-l îmbrace",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M142",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Maimuță geloasă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M143",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Contele care caută un gât",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M144",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Bărbat care a uitat ziua",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M145",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Floare cumpărată de la benzinărie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M146",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Cină cu lumânări prea arsă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M147",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Pacient cu gura deschisă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M148",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Dentist care zice „relaxați-vă”",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M149",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Asistentă cu pensetă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "M150",
+    "tip": "A",
+    "mod": "MIMEAZĂ",
+    "text": "Frizer care dă sfaturi amoroase",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D001",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Un căluț de mare cu burtă de gravid.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D002",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Un pinguin cu papion.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D003",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "O ceapă degerată.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D004",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Un cartof gol, dar sigur pe el.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D005",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Un arici care iubește îmbrățișările.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D006",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Doi melci care aleargă.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D007",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Costumul de baie.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D008",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Un balon cu aer cald.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D009",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Flori comestibile.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D010",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ochelari aburiți.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D011",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Doi cactuși care se pupă.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D012",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Un perete cu urechi.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D013",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Trandafir în dinți.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D014",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Un păun în fața oglinzii.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D015",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Un rac fiert, roșu de rușine.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D016",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Un nasture care sare de la cămașă.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D017",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cartonaș roșu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D018",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Fluier de arbitru",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D019",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Trofeu de consolare",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D020",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Telefon cu ring light",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D021",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Portofel gol",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D022",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ochelari de paparazzi",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D023",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Papion de pinguin",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D024",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Periuță uriașă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D025",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pantofi de balet",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D026",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Microfon căzut",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D027",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Canapea TV",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D028",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cameră de filmat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D029",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Halteră minusculă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D030",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Bilă de bălegar",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D031",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cântar XXL",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D032",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Arbore cu nume celebre",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D033",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Microfon",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D034",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Arbore genealogic",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D035",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ghips pentru șarpe",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D036",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Adidași de melc",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D037",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Undiță cu momeală",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D038",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ego gonflabil",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D039",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Coroană prea mare",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D040",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Oglindă de buzunar",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D041",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ecografie marină",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D042",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Burtă de căluț",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D043",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cărucior subacvatic",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D044",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Scaun de dentist XXL",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D045",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Stetoscop lung",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D046",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ochelari pentru elefant",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D047",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Filtru de frumusețe",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D048",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Selfie de baie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D049",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Telefon spart",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D050",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Simulare",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D051",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Mănușă de box",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D052",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Microfon ars",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D053",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Măr lui Adam",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D054",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pai roșu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D055",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ganteră de os",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D056",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Nas roșu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D057",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Joben gol",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D058",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Telefon mut",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D059",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Număr de ordine",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D060",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Card refuzat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D061",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Coadă de supermarket",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D062",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ou cu ruj",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D063",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pene de gală",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D064",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Microfon de cocoș",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D065",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Biberon",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D066",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Catalog școlar",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D067",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Diplomă de părinte",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D068",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Tabla de șah",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D069",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Raft de cărți",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D070",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Colivă cu lumânări",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D071",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Lingură solemnă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D072",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Tort de pomenire",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D073",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Detector de minciuni",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D074",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Scaun de spovedanie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D075",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Prompter stins",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D076",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cap de struț în nisip",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D077",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Mască de raton",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D078",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Coș cu ouă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D079",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Bară cu discuri",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D080",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Tricou fără mâneci",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D081",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pachet de șase",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D082",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Bloc cu zece etaje",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D083",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pâlnie la perete",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D084",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pantofi lăsați în fața ușii",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D085",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Turbincă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D086",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Traistă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D087",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ghioagă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D088",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Sacul lui Păcală",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D089",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pălărie de păcălit",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D090",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cizmă cu gaură",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D091",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pantof de cristal",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D092",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Rochie de bal",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D093",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Oglinjoară",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D094",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Poartă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D095",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Fluier",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D096",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Tricou scos la sărbătorit",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D097",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Platou TV",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D098",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Machiaj de platou",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D099",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Canapea de studio",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D100",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Emoticon cu inimă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D101",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Poză cu trandafiri",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D102",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Telefon cu ecran crăpat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D103",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ou roșu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D104",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cozonac",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D105",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Lumânare de Înviere",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D106",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Căciulă de miel",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D107",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Găleată",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D108",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Furcă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D109",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ceașcă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D110",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Fierbător",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D111",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pâine prăjită",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D112",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Coș de baschet",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D113",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Minge ovală",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D114",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Minge de handbal",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D115",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Schiuri",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D116",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Patine",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D117",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Placă de snowboard",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D118",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Undiță",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D119",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cizme de pescar",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D120",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pușcă cu pălărie de vânător",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D121",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Geacă roz cu inscripție",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D122",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pieptene în buzunar",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D123",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Mașină decapotabilă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D124",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Mănuși de box",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D125",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Ou crud în pahar",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D126",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Scări",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D127",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pălărie de pirat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D128",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Hartă a comorii",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D129",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cufăr",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D130",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pelerină",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D131",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cabină de telefon",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D132",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Liană",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D133",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pânză în jurul șoldurilor",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D134",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Junglă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D135",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pelerină neagră",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D136",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Dinți ascuțiți",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D137",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Sicriu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D138",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Inimă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D139",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cutie de bomboane",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D140",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Urs de pluș",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D141",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Lampă de dentist",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D142",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Burghiu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D143",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Fișă cu dinți",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D144",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Foarfecă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D145",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Uscător",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D146",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Bigudiuri",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D147",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Iepure",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D148",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Pălărie înaltă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D149",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Cărți de joc",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "D150",
+    "tip": "A",
+    "mod": "DESENEAZĂ",
+    "text": "Mașină de vânt",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E001",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Diferența dintre «sunt spontan» și «n-am făcut nicio rezervare».",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E002",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Ete fleoșc! – replica roșiei.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E003",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Stevie Wonder și Michael Jackson – veri, potrivit lui Janet.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E004",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Janet Jackson și Tracy Chapman – verișoare.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E005",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Samuel L. Jackson – văr declarat de Janet, legătură negată anterior de el.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E006",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Marky Mark = Mark Wahlberg.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E007",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Nicolas Cage – nepotul lui Francis Ford Coppola.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E008",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Janet Jackson și Michael Jackson: soră și frate.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E009",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Gândacul de bălegar: campion la forța relativă.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E010",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Căluțul de mare: tatăl care naște.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E011",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "A trage cu ochiul.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E012",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "A face pe mortul în păpușoi.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E013",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "A-i da cuiva papucii.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E014",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Ce zice ciocolata când o ții în mână? „Mă topesc!”",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E015",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Coșul de cumpărături al unui burlac.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E016",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Cleopatra și baia în lapte.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E017",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "29 februarie – ziua în care femeia poate cere mâna bărbatului.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E018",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Dragobete – sărbătoarea dragostei la români.",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E019",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "De ce se spune „Mărul discordiei”? Răspuns: zeița Eris a aruncat un măr „pentru cea mai frumoasă” și a început războiul Troiei",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E020",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "De ce ne sărutăm sub vâsc? Răspuns: tradiție veche – cine stă sub vâsc nu poate refuza un sărut",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E021",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "De ce se aruncă orez la nuntă? Răspuns: simbol al belșugului și al fertilității",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E022",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Autogol",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E023",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Penalty ratat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E024",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Clickbait",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E025",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Viral",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E026",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Cringe",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E027",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Camuflaj",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E028",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Trompă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E029",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Pene",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E030",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Emisiune în direct",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E031",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Gafă televizată",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E032",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Pauză publicitară",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E033",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Forță relativă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E034",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Record de greutate",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E035",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Campion la tras",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E036",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Janet și Stevie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E037",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Janet și Tracy",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E038",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Janet și Samuel L",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E039",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Nevertebrat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E040",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Vertebrat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E041",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Hermafrodit",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E042",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Complexul Napoleon",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E043",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Narcisism",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E044",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Autosuficiență",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E045",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Marsupiu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E046",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Naștere masculină",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E047",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Fertilizare",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E048",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Colți",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E049",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Gât lung",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E050",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Photoshop",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E051",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Deepfake",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E052",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Selfie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E053",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Knockout",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E054",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Offside",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E055",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "VAR",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E056",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Măr interzis",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E057",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Sânge sintetic",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E058",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Pantomimă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E059",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Prestidigitație",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E060",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Iluzie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E061",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Faimă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E062",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "VIP",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E063",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Verificare de sold",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E064",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Cloșcă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E065",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Ouat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E066",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Coteț",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E067",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Paternitate",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E068",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Maternitate",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E069",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Moștenire genetică",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E070",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "KO",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E071",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Mat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E072",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Piruetă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E073",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Colivă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E074",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Parastas",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E075",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Pomană",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E076",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Ipocrizie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E077",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Mărturisire",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E078",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Scuză publică",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E079",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Hoț de găini",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E080",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Struț",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E081",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Vulpe vicleană",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E082",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Abonament nefolosit",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E083",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Proteine",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E084",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Burtă trasă în piept",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E085",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Zgomot după zece",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E086",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Cutie poștală comună",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E087",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Interfon",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E088",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Povestea porcului",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E089",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Moș Nichifor Coțcariul",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E090",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Amintiri din copilărie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E091",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Boier păcălit",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E092",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Pariul cu ciobanul",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E093",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Încurcă lume",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E094",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Prinț care sărută prima oară",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E095",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Fericiți până la adânci bătrâneți",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E096",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Mama vitregă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E097",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Ofsaid",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E098",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Prelungiri",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E099",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Mâna lui Dumnezeu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E100",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Acces Direct",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E101",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Prânz la TV",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E102",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Emisiune live",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E103",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Bună dimineața cu cafea",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E104",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Mesaj șters prea târziu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E105",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Poze cu flori",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E106",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Hristos a înviat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E107",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Drob de miel",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E108",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Pască",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E109",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Sat fără semnal",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E110",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Șezătoare",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E111",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Hora satului",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E112",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Espresso",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E113",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Cappuccino",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E114",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Latte macchiato",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E115",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Time-out",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E116",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Hat-trick",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E117",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Fotbal american",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E118",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Sărituri cu schiurile",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E119",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Patinaj artistic",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E120",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Cădere pe gheață",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E121",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Peștele care a scăpat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E122",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Poveste de vânător",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E123",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Pește de mărimea brațului",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E124",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Summer Nights",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E125",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "You're the One That I Want",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E126",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Pink Ladies",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E127",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Eye of the Tiger",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E128",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Adrian",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E129",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Mănușa de aur",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E130",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Rom",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E131",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Ahoi",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E132",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Comoară îngropată",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E133",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Kryptonită",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E134",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Clark Kent",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E135",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Mai rapid decât un glonț",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E136",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "„Eu Tarzan, tu Jane”",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E137",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Cheeta",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E138",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Țipătul din junglă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E139",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Transilvania",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E140",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Bram Stoker",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E141",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Vampir",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E142",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Sfântul Valentin",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E143",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Meniu pentru doi la preț triplu",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E144",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Cadoul uitat",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E145",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "„Deschideți mai larg”",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E146",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Carie",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E147",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Plombă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E148",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Bârfa de la coafor",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E149",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Păr nou, viață nouă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "E150",
+    "tip": "A",
+    "mod": "EXPLICĂ",
+    "text": "Coafură de nuntă",
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F001",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Mamma mia, here I go again” – Răspuns: Mamma Mia, ABBA",
+    "artist": "ABBA",
+    "titlu": "Mamma Mia",
+    "youtubeId": "unfzfe8f9NI",
+    "youtube": "unfzfe8f9NI",
+    "startSeconds": 49,
+    "youtubeStart": 49,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F002",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Girls just want to have fun” – Răspuns: Girls Just Want to Have Fun, Cyndi Lauper",
+    "artist": "Cyndi Lauper",
+    "titlu": "Girls Just Want to Have Fun",
+    "youtubeId": "PIb6AZdTr-A",
+    "youtube": "PIb6AZdTr-A",
+    "startSeconds": 37,
+    "youtubeStart": 37,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F003",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„If you wanna be my lover, you gotta get with my friends” – Răspuns: Wannabe, Spice Girls",
+    "artist": "Spice Girls",
+    "titlu": "Wannabe",
+    "youtubeId": "gJLIiF15wjQ",
+    "youtube": "gJLIiF15wjQ",
+    "startSeconds": 18,
+    "youtubeStart": 18,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F004",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Tornerò, tornerò, la mia vita ti darò” – Răspuns: Tornerò, Mihai Trăistariu",
+    "artist": "Mihai Trăistariu",
+    "titlu": "Tornerò",
+    "youtubeId": "BeSP2lEUgRM",
+    "youtube": "BeSP2lEUgRM",
+    "startSeconds": 36,
+    "youtubeStart": 36,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F005",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Bunica bate doba, bunica bate tare” – Răspuns: Boonika bate doba, Zdob și Zdub",
+    "artist": "Zdob și Zdub",
+    "titlu": "Boonika bate doba",
+    "youtubeId": "8gyT_EHO2o0",
+    "youtube": "8gyT_EHO2o0",
+    "startSeconds": 59,
+    "youtubeStart": 59,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F006",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Yaadon Ki Baaraat” – Răspuns: Lanțul amintirilor, Coloana sonoră (Yaadon Ki Baaraat)",
+    "artist": "Coloana sonoră (Yaadon Ki Baaraat)",
+    "titlu": "Lanțul amintirilor",
+    "youtubeId": "HNPzPI6ATxs",
+    "youtube": "HNPzPI6ATxs",
+    "startSeconds": 104,
+    "youtubeStart": 104,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F007",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Hai să dăm mână cu mână” – Răspuns: Hora Unirii, Cântec tradițional românesc",
+    "artist": "Cântec tradițional românesc",
+    "titlu": "Hora Unirii",
+    "youtubeId": "jEUfTba6ZE8",
+    "youtube": "jEUfTba6ZE8",
+    "startSeconds": 22,
+    "youtubeStart": 22,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F008",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Ma-ia-hii, ma-ia-hoo, ma-ia-ha” – Răspuns: Dragostea din tei, O-Zone",
+    "artist": "O-Zone",
+    "titlu": "Dragostea din tei",
+    "youtubeId": "YnopHCL1Jk8",
+    "youtube": "YnopHCL1Jk8",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F009",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Of, viața mea” – Răspuns: Of, viața mea, Costi Ioniță și Adrian Minune",
+    "artist": "Costi Ioniță și Adrian Minune",
+    "titlu": "Of, viața mea",
+    "youtubeId": "Ca_1rQjFgS0",
+    "youtube": "Ca_1rQjFgS0",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F010",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Cine mă strigă în noapte?” – Răspuns: Cine mă strigă în noapte?, Iris",
+    "artist": "Iris",
+    "titlu": "Cine mă strigă în noapte?",
+    "youtubeId": "ypgKczVbGR0",
+    "youtube": "ypgKczVbGR0",
+    "startSeconds": 114,
+    "youtubeStart": 114,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F011",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„O sole mio” – Răspuns: ’O sole mio, Luciano Pavarotti",
+    "artist": "Luciano Pavarotti",
+    "titlu": "’O sole mio",
+    "youtubeId": "eQSNVBLTXYY",
+    "youtube": "eQSNVBLTXYY",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F012",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Eu vara nu dorm” – Răspuns: Vara nu dorm, Connect-R",
+    "artist": "Connect-R",
+    "titlu": "Vara nu dorm",
+    "youtubeId": "vo2GRRGUXjE",
+    "youtube": "vo2GRRGUXjE",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F013",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Mi-aș fi vândut și sufletul pentru o femeie cum ești tu” – Răspuns: În lipsa mea, Smiley feat. Uzzi",
+    "artist": "Smiley feat. Uzzi",
+    "titlu": "În lipsa mea",
+    "youtubeId": "joCK1xdKsPI",
+    "youtube": "joCK1xdKsPI",
+    "startSeconds": 56,
+    "youtubeStart": 56,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F014",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Amintirile mă chinuiesc, amintirile mă răscolesc” – Răspuns: Amintirile, 3 Sud Est",
+    "artist": "3 Sud Est",
+    "titlu": "Amintirile",
+    "youtubeId": "vEgvE8pvFiw",
+    "youtube": "vEgvE8pvFiw",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F015",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Dar să nu-mi iei niciodată dragostea” – Răspuns: Să nu-mi iei niciodată dragostea, Holograf",
+    "artist": "Holograf",
+    "titlu": "Să nu-mi iei niciodată dragostea",
+    "youtubeId": "R_u2zGSApSo",
+    "youtube": "R_u2zGSApSo",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F016",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Poate, dacă ploaia s-ar opri” – Răspuns: Dacă ploaia s-ar opri, Cargo",
+    "artist": "Cargo",
+    "titlu": "Dacă ploaia s-ar opri",
+    "youtubeId": "VFa7IeQf5SE",
+    "youtube": "VFa7IeQf5SE",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F017",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Ploaia care va veni le va potopi pe toate” – Răspuns: Ploaia care va veni, Pasărea Colibri",
+    "artist": "Pasărea Colibri",
+    "titlu": "Ploaia care va veni",
+    "youtubeId": "mHuj8amiJpw",
+    "youtube": "mHuj8amiJpw",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F018",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Nu contează cât de lung am părul” – Răspuns: Vinovații fără vină, Pasărea Colibri (Florian Pittiș)",
+    "artist": "Pasărea Colibri (Florian Pittiș)",
+    "titlu": "Vinovații fără vină",
+    "youtubeId": "ye4l6wS2PO4",
+    "youtube": "ye4l6wS2PO4",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F019",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Nu am chef azi, nu am chef azi, n-am chef de nimic” – Răspuns: Nu am chef azi, Vama Veche",
+    "artist": "Vama Veche",
+    "titlu": "Nu am chef azi",
+    "youtubeId": "UdLmfUrFUrU",
+    "youtube": "UdLmfUrFUrU",
+    "startSeconds": 37,
+    "youtubeStart": 37,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F020",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Tânăr vreau mereu să fiu” – Răspuns: 20 (Ca la 20 de ani), Voltaj",
+    "artist": "Voltaj",
+    "titlu": "20 (Ca la 20 de ani)",
+    "youtubeId": "R4MKezrLLz8",
+    "youtube": "R4MKezrLLz8",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F021",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Și-nc-odată, măi băieți, hop ș-așa, ș-așa” – Răspuns: Ciuleandra, Maria Tănase",
+    "artist": "Maria Tănase",
+    "titlu": "Ciuleandra",
+    "youtubeId": "0W395ryBuqg",
+    "youtube": "0W395ryBuqg",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F022",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„It's fun to stay at the YMCA” – Răspuns: YMCA, Village People",
+    "artist": "Village People",
+    "titlu": "YMCA",
+    "youtubeId": "CS9OO0S5w2k",
+    "youtube": "CS9OO0S5w2k",
+    "startSeconds": 54,
+    "youtubeStart": 54,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F023",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Oppa Gangnam style” – Răspuns: Gangnam Style, PSY",
+    "artist": "PSY",
+    "titlu": "Gangnam Style",
+    "youtubeId": "9bZkp7q19f0",
+    "youtube": "9bZkp7q19f0",
+    "startSeconds": 68,
+    "youtubeStart": 68,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F024",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Chorando se foi quem um dia só me fez chorar” (fonetic: „Soara du și voi che iumgia soami fesoraa”) – Răspuns: Lambada, Kaoma",
+    "artist": "Kaoma",
+    "titlu": "Lambada",
+    "youtubeId": "WMT5XzXFhUs",
+    "youtube": "WMT5XzXFhUs",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F025",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Waka waka, eh eh” – Răspuns: Waka Waka (This Time for Africa), Shakira",
+    "artist": "Shakira",
+    "titlu": "Waka Waka (This Time for Africa)",
+    "youtubeId": "pRpeEdMmmQ0",
+    "youtube": "pRpeEdMmmQ0",
+    "startSeconds": 65,
+    "youtubeStart": 65,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F026",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„We will, we will rock you” – Răspuns: We Will Rock You, Queen",
+    "artist": "Queen",
+    "titlu": "We Will Rock You",
+    "youtubeId": "-tJYN-eG1zk",
+    "youtube": "-tJYN-eG1zk",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F027",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„I will survive” – Răspuns: I Will Survive, Gloria Gaynor",
+    "artist": "Gloria Gaynor",
+    "titlu": "I Will Survive",
+    "youtubeId": "6dYWe1c3OyU",
+    "youtube": "6dYWe1c3OyU",
+    "startSeconds": 55,
+    "youtubeStart": 55,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F028",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Deșteaptă-te, române, din somnul cel de moarte” – Răspuns: Deșteaptă-te, române! (imnul României)",
+    "artist": "române! (imnul României)",
+    "titlu": "Deșteaptă-te",
+    "youtubeId": "kqYCLYCQ2vs",
+    "youtube": "kqYCLYCQ2vs",
+    "startSeconds": 1,
+    "youtubeStart": 1,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F029",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„You make me dance, bring me up, bring me down” – Răspuns: Mr. Saxobeat, Alexandra Stan",
+    "artist": "Alexandra Stan",
+    "titlu": "Mr. Saxobeat",
+    "youtubeId": "nwsewSMWIas",
+    "youtube": "nwsewSMWIas",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F030",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„De-ai fi tu salcie la mal” – Răspuns: De-ai fi tu salcie la mal, Mihaela Mihai",
+    "artist": "Mihaela Mihai",
+    "titlu": "De-ai fi tu salcie la mal",
+    "youtubeId": "jgQlwceibEI",
+    "youtube": "jgQlwceibEI",
+    "startSeconds": 3,
+    "youtubeStart": 3,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F031",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Stop! Collaborate and listen, Ice is back with my brand new invention” – Răspuns: Ice Ice Baby, Vanilla Ice",
+    "artist": "Vanilla Ice",
+    "titlu": "Ice Ice Baby",
+    "youtubeId": "rog8ou-ZepE",
+    "youtube": "rog8ou-ZepE",
+    "startSeconds": 17,
+    "youtubeStart": 17,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F032",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Stop! Hammer time!” – Răspuns: U Can't Touch This, MC Hammer",
+    "artist": "MC Hammer",
+    "titlu": "U Can't Touch This",
+    "youtubeId": "otCpCn0l4Wo",
+    "youtube": "otCpCn0l4Wo",
+    "startSeconds": 13,
+    "youtubeStart": 13,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F033",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„'Cause I, I, I'm in the stars tonight” – Răspuns: Dynamite, BTS",
+    "artist": "BTS",
+    "titlu": "Dynamite",
+    "youtubeId": "gdZLi9oWNZg",
+    "youtube": "gdZLi9oWNZg",
+    "startSeconds": 23,
+    "youtubeStart": 23,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F034",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„It was me who ran into it, I'm okay / We goin' higher in the next city / Looking down the buildings, fly all day” – Răspuns: MIROH, Stray Kids",
+    "artist": "Stray Kids",
+    "titlu": "MIROH",
+    "youtubeId": "QJXyBGYUI9o",
+    "youtube": "QJXyBGYUI9o",
+    "startSeconds": 158,
+    "youtubeStart": 158,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F035",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Tutti frutti, te khelas” – Răspuns: Tutti Frutti, Adrian Minune (Copilul Minune)",
+    "artist": "Adrian Minune (Copilul Minune)",
+    "titlu": "Tutti Frutti",
+    "youtubeId": "ZIsF-1Lo2V0",
+    "youtube": "ZIsF-1Lo2V0",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F036",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„I'm lonely, lonely” – Răspuns: Lonely, Nana",
+    "artist": "Nana",
+    "titlu": "Lonely",
+    "youtubeId": "99f_P5YKnX8",
+    "youtube": "99f_P5YKnX8",
+    "startSeconds": 0,
+    "youtubeStart": 0,
+    "note": ""
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F037",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Hai acasă” – Răspuns: Hai acasă, Gil Dobrică",
+    "artist": "Gil Dobrică",
+    "titlu": "Hai acasă",
+    "youtubeId": "KJypqJxPCFY",
+    "youtube": "KJypqJxPCFY",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F038",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Veta” – Răspuns: Veta, Ștefan Bănică",
+    "artist": "Ștefan Bănică",
+    "titlu": "Veta",
+    "youtubeId": "9y4AEoNrtBQ",
+    "youtube": "9y4AEoNrtBQ",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F039",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Trenulețul” – Răspuns: Trenulețul, Zdob și Zdub & Frații Advahov",
+    "artist": "Zdob și Zdub & Frații Advahov",
+    "titlu": "Trenulețul",
+    "youtubeId": "bGNT5Uh-WKw",
+    "youtube": "bGNT5Uh-WKw",
+    "startSeconds": 48,
+    "youtubeStart": 48,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F040",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Sandu” – Răspuns: Sandu, Fără Zahăr",
+    "artist": "Fără Zahăr",
+    "titlu": "Sandu",
+    "youtubeId": "BU7gQ9_Bg7c",
+    "youtube": "BU7gQ9_Bg7c",
+    "startSeconds": 40,
+    "youtubeStart": 40,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F041",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Criogenia salvează România” – Răspuns: Criogenia salvează România, Taxi",
+    "artist": "Taxi",
+    "titlu": "Criogenia salvează România",
+    "youtubeId": "uczUUbG5X90",
+    "youtube": "uczUUbG5X90",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F042",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Hopa Hopa” – Răspuns: Hopa Hopa, Bosquito",
+    "artist": "Bosquito",
+    "titlu": "Hopa Hopa",
+    "youtubeId": "L6aKYzIQIZs",
+    "youtube": "L6aKYzIQIZs",
+    "startSeconds": 40,
+    "youtubeStart": 40,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F043",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Pepita” – Răspuns: Pepita, Bosquito",
+    "artist": "Bosquito",
+    "titlu": "Pepita",
+    "youtubeId": "BwtWOBgEG1k",
+    "youtube": "BwtWOBgEG1k",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F044",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Bună seara, iubite” – Răspuns: Bună seara, iubite, Loredana",
+    "artist": "Loredana",
+    "titlu": "Bună seara, iubite",
+    "youtubeId": "-JSlZWR3lJs",
+    "youtube": "-JSlZWR3lJs",
+    "startSeconds": 52,
+    "youtubeStart": 52,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F045",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Zig-Zagga” – Răspuns: Zig-Zagga, Loredana",
+    "artist": "Loredana",
+    "titlu": "Zig-Zagga",
+    "youtubeId": "HFCXJMnEd5o",
+    "youtube": "HFCXJMnEd5o",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F046",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Pierdut buletin” – Răspuns: Pierdut buletin, Smiley, DOC & Motzu",
+    "artist": "Smiley, DOC & Motzu",
+    "titlu": "Pierdut buletin",
+    "youtubeId": "LCCoyWbKMl8",
+    "youtube": "LCCoyWbKMl8",
+    "startSeconds": 40,
+    "youtubeStart": 40,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F047",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Acasă” – Răspuns: Acasă, Smiley",
+    "artist": "Smiley",
+    "titlu": "Acasă",
+    "youtubeId": "bORzlBW5QFU",
+    "youtube": "bORzlBW5QFU",
+    "startSeconds": 48,
+    "youtubeStart": 48,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F048",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Pe aripi de vânt” – Răspuns: Pe aripi de vânt, Delia",
+    "artist": "Delia",
+    "titlu": "Pe aripi de vânt",
+    "youtubeId": "Dxf_p54Ncuc",
+    "youtube": "Dxf_p54Ncuc",
+    "startSeconds": 55,
+    "youtubeStart": 55,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F049",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Gașca mea” – Răspuns: Gașca mea, Hi-Q",
+    "artist": "Hi-Q",
+    "titlu": "Gașca mea",
+    "youtubeId": "dDaBzSmME0o",
+    "youtube": "dDaBzSmME0o",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F050",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Lasă-mă papa la mare” – Răspuns: Lasă-mă papa la mare, Andre",
+    "artist": "Andre",
+    "titlu": "Lasă-mă papa la mare",
+    "youtubeId": "Y1xHcbXrwSM",
+    "youtube": "Y1xHcbXrwSM",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F051",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Oare știi” – Răspuns: Oare știi, Simplu",
+    "artist": "Simplu",
+    "titlu": "Oare știi",
+    "youtubeId": "h0KWuPjIFp8",
+    "youtube": "h0KWuPjIFp8",
+    "startSeconds": 40,
+    "youtubeStart": 40,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F052",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Doi ochi căprui” – Răspuns: Doi ochi căprui, Bambi",
+    "artist": "Bambi",
+    "titlu": "Doi ochi căprui",
+    "youtubeId": "dBfeUR6Jfd4",
+    "youtube": "dBfeUR6Jfd4",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F053",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Ți-am promis” – Răspuns: Ți-am promis, Akcent",
+    "artist": "Akcent",
+    "titlu": "Ți-am promis",
+    "youtubeId": "qrrE3Q4DpEE",
+    "youtube": "qrrE3Q4DpEE",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F054",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Pentru ea” – Răspuns: Pentru ea, Animal X",
+    "artist": "Animal X",
+    "titlu": "Pentru ea",
+    "youtubeId": "jdOeqi1whcc",
+    "youtube": "jdOeqi1whcc",
+    "startSeconds": 40,
+    "youtubeStart": 40,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F055",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Ghiță” – Răspuns: Ghiță, Cleopatra Stratan",
+    "artist": "Cleopatra Stratan",
+    "titlu": "Ghiță",
+    "youtubeId": "imtSh23QYGk",
+    "youtube": "imtSh23QYGk",
+    "startSeconds": 32,
+    "youtubeStart": 32,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F056",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Avioane de hârtie” – Răspuns: Avioane de hârtie, Shift feat. Andra",
+    "artist": "Shift feat. Andra",
+    "titlu": "Avioane de hârtie",
+    "youtubeId": "b8LGHhgHd8o",
+    "youtube": "b8LGHhgHd8o",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F057",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Violeta” – Răspuns: Violeta, Sarmalele Reci",
+    "artist": "Sarmalele Reci",
+    "titlu": "Violeta",
+    "youtubeId": "KlE81sWDDTI",
+    "youtube": "KlE81sWDDTI",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F058",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Imperfect” – Răspuns: Imperfect, Carla's Dreams",
+    "artist": "Carla's Dreams",
+    "titlu": "Imperfect",
+    "youtubeId": "K9HO23XjfZc",
+    "youtube": "K9HO23XjfZc",
+    "startSeconds": 48,
+    "youtubeStart": 48,
+    "note": "Pop / Dance & Umor Românesc"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F059",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Rock Me Amadeus” – Răspuns: Rock Me Amadeus, Falco",
+    "artist": "Falco",
+    "titlu": "Rock Me Amadeus",
+    "youtubeId": "y-H895vrIU8",
+    "youtube": "y-H895vrIU8",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F060",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„My Heart Will Go On” – Răspuns: My Heart Will Go On, Celine Dion",
+    "artist": "Celine Dion",
+    "titlu": "My Heart Will Go On",
+    "youtubeId": "9bFHsd3o1w0",
+    "youtube": "9bFHsd3o1w0",
+    "startSeconds": 65,
+    "youtubeStart": 65,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F061",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„I Will Always Love You” – Răspuns: I Will Always Love You, Whitney Houston",
+    "artist": "Whitney Houston",
+    "titlu": "I Will Always Love You",
+    "youtubeId": "3JWTaaS7LdU",
+    "youtube": "3JWTaaS7LdU",
+    "startSeconds": 185,
+    "youtubeStart": 185,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F062",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Dancing Queen” – Răspuns: Dancing Queen, ABBA",
+    "artist": "ABBA",
+    "titlu": "Dancing Queen",
+    "youtubeId": "xFrGuyw1V8s",
+    "youtube": "xFrGuyw1V8s",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F063",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Stayin' Alive” – Răspuns: Stayin' Alive, Bee Gees",
+    "artist": "Bee Gees",
+    "titlu": "Stayin' Alive",
+    "youtubeId": "fNFzfwLM72c",
+    "youtube": "fNFzfwLM72c",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F064",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Scatman (Ski-Ba-Bop-Ba-Dop-Bop)” – Răspuns: Scatman (Ski-Ba-Bop-Ba-Dop-Bop), Scatman John",
+    "artist": "Scatman John",
+    "titlu": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+    "youtubeId": "Hy8kmNEo1i8",
+    "youtube": "Hy8kmNEo1i8",
+    "startSeconds": 18,
+    "youtubeStart": 18,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F065",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Cotton Eye Joe” – Răspuns: Cotton Eye Joe, Rednex",
+    "artist": "Rednex",
+    "titlu": "Cotton Eye Joe",
+    "youtubeId": "mOYZaiDZ7BM",
+    "youtube": "mOYZaiDZ7BM",
+    "startSeconds": 28,
+    "youtubeStart": 28,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F066",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Blue (Da Ba Dee)” – Răspuns: Blue (Da Ba Dee), Eiffel 65",
+    "artist": "Eiffel 65",
+    "titlu": "Blue (Da Ba Dee)",
+    "youtubeId": "68ugkg9RePc",
+    "youtube": "68ugkg9RePc",
+    "startSeconds": 34,
+    "youtubeStart": 34,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F067",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Never Gonna Give You Up” – Răspuns: Never Gonna Give You Up, Rick Astley",
+    "artist": "Rick Astley",
+    "titlu": "Never Gonna Give You Up",
+    "youtubeId": "3BFTio5296w",
+    "youtube": "3BFTio5296w",
+    "startSeconds": 43,
+    "youtubeStart": 43,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F068",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Cheri Cheri Lady” – Răspuns: Cheri Cheri Lady, Modern Talking",
+    "artist": "Modern Talking",
+    "titlu": "Cheri Cheri Lady",
+    "youtubeId": "eNvUS-6PTbs",
+    "youtube": "eNvUS-6PTbs",
+    "startSeconds": 48,
+    "youtubeStart": 48,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F069",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Rivers of Babylon” – Răspuns: Rivers of Babylon, Boney M.",
+    "artist": "Boney M.",
+    "titlu": "Rivers of Babylon",
+    "youtubeId": "l3QxT-w3WMo",
+    "youtube": "l3QxT-w3WMo",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F070",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Daddy Cool” – Răspuns: Daddy Cool, Boney M.",
+    "artist": "Boney M.",
+    "titlu": "Daddy Cool",
+    "youtubeId": "rYoALQp7BfY",
+    "youtube": "rYoALQp7BfY",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F071",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Livin' la Vida Loca” – Răspuns: Livin' la Vida Loca, Ricky Martin",
+    "artist": "Ricky Martin",
+    "titlu": "Livin' la Vida Loca",
+    "youtubeId": "p47fEXGabaY",
+    "youtube": "p47fEXGabaY",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F072",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Whenever, Wherever” – Răspuns: Whenever, Wherever, Shakira",
+    "artist": "Shakira",
+    "titlu": "Whenever, Wherever",
+    "youtubeId": "weRHyjj34ZE",
+    "youtube": "weRHyjj34ZE",
+    "startSeconds": 46,
+    "youtubeStart": 46,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F073",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Alors on danse” – Răspuns: Alors on danse, Stromae",
+    "artist": "Stromae",
+    "titlu": "Alors on danse",
+    "youtubeId": "VHoT4N43jK8",
+    "youtube": "VHoT4N43jK8",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F074",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Beat It” – Răspuns: Beat It, Michael Jackson",
+    "artist": "Michael Jackson",
+    "titlu": "Beat It",
+    "youtubeId": "oRdxUFDoQe0",
+    "youtube": "oRdxUFDoQe0",
+    "startSeconds": 52,
+    "youtubeStart": 52,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F075",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Smooth Criminal” – Răspuns: Smooth Criminal, Michael Jackson",
+    "artist": "Michael Jackson",
+    "titlu": "Smooth Criminal",
+    "youtubeId": "_mMyPJSx8RU",
+    "youtube": "_mMyPJSx8RU",
+    "startSeconds": 55,
+    "youtubeStart": 55,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F076",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Take On Me” – Răspuns: Take On Me, a-ha",
+    "artist": "a-ha",
+    "titlu": "Take On Me",
+    "youtubeId": "djV11Xbc914",
+    "youtube": "djV11Xbc914",
+    "startSeconds": 52,
+    "youtubeStart": 52,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F077",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Total Eclipse of the Heart” – Răspuns: Total Eclipse of the Heart, Bonnie Tyler",
+    "artist": "Bonnie Tyler",
+    "titlu": "Total Eclipse of the Heart",
+    "youtubeId": "lcOxhH8N3Bo",
+    "youtube": "lcOxhH8N3Bo",
+    "startSeconds": 55,
+    "youtubeStart": 55,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F078",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„September” – Răspuns: September, Earth, Wind & Fire",
+    "artist": "Earth, Wind & Fire",
+    "titlu": "September",
+    "youtubeId": "Gs069dndIYk",
+    "youtube": "Gs069dndIYk",
+    "startSeconds": 48,
+    "youtubeStart": 48,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F079",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Let's Twist Again” – Răspuns: Let's Twist Again, Chubby Checker",
+    "artist": "Chubby Checker",
+    "titlu": "Let's Twist Again",
+    "youtubeId": "md-k3_D08cg",
+    "youtube": "md-k3_D08cg",
+    "startSeconds": 18,
+    "youtubeStart": 18,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F080",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Happy” – Răspuns: Happy, Pharrell Williams",
+    "artist": "Pharrell Williams",
+    "titlu": "Happy",
+    "youtubeId": "ZbZSe6N_BXs",
+    "youtube": "ZbZSe6N_BXs",
+    "startSeconds": 30,
+    "youtubeStart": 30,
+    "note": "Pop / Disco / Dance Internațional"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F081",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Noi suntem români” – Răspuns: Noi suntem români, Nicolae Furdui Iancu",
+    "artist": "Nicolae Furdui Iancu",
+    "titlu": "Noi suntem români",
+    "youtubeId": "gxKa6hrGnmM",
+    "youtube": "gxKa6hrGnmM",
+    "startSeconds": 32,
+    "youtubeStart": 32,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F082",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Treceți, batalioane române, Carpații” – Răspuns: Treceți, batalioane române, Carpații, Nicolae Furdui Iancu",
+    "artist": "Nicolae Furdui Iancu",
+    "titlu": "Treceți, batalioane române, Carpații",
+    "youtubeId": "U_IV2Qs29LU",
+    "youtube": "U_IV2Qs29LU",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F083",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Mai întoarce, Doamne, roata” – Răspuns: Mai întoarce, Doamne, roata, Irina Loghin",
+    "artist": "Irina Loghin",
+    "titlu": "Mai întoarce, Doamne, roata",
+    "youtubeId": "fUKpMaLgAKI",
+    "youtube": "fUKpMaLgAKI",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F084",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Întoarce-te, bade-n sat” – Răspuns: Întoarce-te, bade-n sat, Irina Loghin",
+    "artist": "Irina Loghin",
+    "titlu": "Întoarce-te, bade-n sat",
+    "youtubeId": "zxIagcHA1ZQ",
+    "youtube": "zxIagcHA1ZQ",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F085",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Dă, mamă, cu biciu-n mine” – Răspuns: Dă, mamă, cu biciu-n mine, Gabi Luncă",
+    "artist": "Gabi Luncă",
+    "titlu": "Dă, mamă, cu biciu-n mine",
+    "youtubeId": "0D1zlaF2Axo",
+    "youtube": "0D1zlaF2Axo",
+    "startSeconds": 32,
+    "youtubeStart": 32,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F086",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Într-o zi la poarta mea” – Răspuns: Într-o zi la poarta mea, Gabi Luncă",
+    "artist": "Gabi Luncă",
+    "titlu": "Într-o zi la poarta mea",
+    "youtubeId": "05tvd7Pb3NQ",
+    "youtube": "05tvd7Pb3NQ",
+    "startSeconds": 28,
+    "youtubeStart": 28,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F087",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Lume, lume” – Răspuns: Lume, lume, Maria Tănase",
+    "artist": "Maria Tănase",
+    "titlu": "Lume, lume",
+    "youtubeId": "79QVepeBrWA",
+    "youtube": "79QVepeBrWA",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F088",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„M-am născut lângă Carpați” – Răspuns: M-am născut lângă Carpați, Ion Dolănescu",
+    "artist": "Ion Dolănescu",
+    "titlu": "M-am născut lângă Carpați",
+    "youtubeId": "503IoRVZ6e4",
+    "youtube": "503IoRVZ6e4",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F089",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Radu mamii, Radule” – Răspuns: Radu mamii, Radule, Benone Sinulescu",
+    "artist": "Benone Sinulescu",
+    "titlu": "Radu mamii, Radule",
+    "youtubeId": "GRxbiNq6FqI",
+    "youtube": "GRxbiNq6FqI",
+    "startSeconds": 30,
+    "youtubeStart": 30,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F090",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Cântă cucu-n Bucovina” – Răspuns: Cântă cucu-n Bucovina, Grigore Leșe",
+    "artist": "Grigore Leșe",
+    "titlu": "Cântă cucu-n Bucovina",
+    "youtubeId": "f-wcMfGdMow",
+    "youtube": "f-wcMfGdMow",
+    "startSeconds": 30,
+    "youtubeStart": 30,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F091",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Pușca și cureaua lată” – Răspuns: Pușca și cureaua lată, Valeria și Traian Ilea",
+    "artist": "Valeria și Traian Ilea",
+    "titlu": "Pușca și cureaua lată",
+    "youtubeId": "1zcZ8zNVidg",
+    "youtube": "1zcZ8zNVidg",
+    "startSeconds": 28,
+    "youtubeStart": 28,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F092",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Mona” – Răspuns: Mona, Azur (Nelu Vlad)",
+    "artist": "Azur (Nelu Vlad)",
+    "titlu": "Mona",
+    "youtubeId": "M0Pp_sKHbRA",
+    "youtube": "M0Pp_sKHbRA",
+    "startSeconds": 40,
+    "youtubeStart": 40,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F093",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„S-a rupt lanțul de iubire” – Răspuns: S-a rupt lanțul de iubire, Generic (Dan Ciotoi)",
+    "artist": "Generic (Dan Ciotoi)",
+    "titlu": "S-a rupt lanțul de iubire",
+    "youtubeId": "apLEVBKWnRU",
+    "youtube": "apLEVBKWnRU",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F094",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Chef de chef” – Răspuns: Chef de chef, Nicolae Guță",
+    "artist": "Nicolae Guță",
+    "titlu": "Chef de chef",
+    "youtubeId": "bQKM6xXsFPE",
+    "youtube": "bQKM6xXsFPE",
+    "startSeconds": 40,
+    "youtubeStart": 40,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F095",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„De cine mi-e mie dor” – Răspuns: De cine mi-e mie dor, Nicolae Guță",
+    "artist": "Nicolae Guță",
+    "titlu": "De cine mi-e mie dor",
+    "youtubeId": "eu-Df5D_ZiA",
+    "youtube": "eu-Df5D_ZiA",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F096",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Așa sunt zilele mele” – Răspuns: Așa sunt zilele mele, Adrian Minune",
+    "artist": "Adrian Minune",
+    "titlu": "Așa sunt zilele mele",
+    "youtubeId": "lWZzlHQXhkQ",
+    "youtube": "lWZzlHQXhkQ",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F097",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Dușmanii îmi poartă pică” – Răspuns: Dușmanii îmi poartă pică, Vali Vijelie",
+    "artist": "Vali Vijelie",
+    "titlu": "Dușmanii îmi poartă pică",
+    "youtubeId": "8sXZi4ZpXfE",
+    "youtube": "8sXZi4ZpXfE",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F098",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Zâna zânelor” – Răspuns: Zâna zânelor, Florin Salam",
+    "artist": "Florin Salam",
+    "titlu": "Zâna zânelor",
+    "youtubeId": "-KBTMvlziBk",
+    "youtube": "-KBTMvlziBk",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F099",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Împodobește, mamă, bradul” – Răspuns: Împodobește, mamă, bradul, Fuego",
+    "artist": "Fuego",
+    "titlu": "Împodobește, mamă, bradul",
+    "youtubeId": "ALoPRQFHaM4",
+    "youtube": "ALoPRQFHaM4",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F100",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Trandafir de la Moldova” – Răspuns: Trandafir de la Moldova, Laura Lavric",
+    "artist": "Laura Lavric",
+    "titlu": "Trandafir de la Moldova",
+    "youtubeId": "1CYPhu4aM9g",
+    "youtube": "1CYPhu4aM9g",
+    "startSeconds": 30,
+    "youtubeStart": 30,
+    "note": "Populară, Lăutărească, Manele Curate & Petrecere"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F101",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Kalashnikov” – Răspuns: Kalashnikov, Goran Bregović",
+    "artist": "Goran Bregović",
+    "titlu": "Kalashnikov",
+    "youtubeId": "UqOL7LOR6ko",
+    "youtube": "UqOL7LOR6ko",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F102",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Gas Gas” – Răspuns: Gas Gas, Goran Bregović",
+    "artist": "Goran Bregović",
+    "titlu": "Gas Gas",
+    "youtubeId": "iwvdzVEAZAU",
+    "youtube": "iwvdzVEAZAU",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F103",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Şımarık (Kiss Kiss)” – Răspuns: Şımarık (Kiss Kiss), Tarkan",
+    "artist": "Tarkan",
+    "titlu": "Şımarık (Kiss Kiss)",
+    "youtubeId": "c9r1Vfb51X8",
+    "youtube": "c9r1Vfb51X8",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F104",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Mundian To Bach Ke” – Răspuns: Mundian To Bach Ke, Panjabi MC",
+    "artist": "Panjabi MC",
+    "titlu": "Mundian To Bach Ke",
+    "youtubeId": "x9WO2ieJMYk",
+    "youtube": "x9WO2ieJMYk",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F105",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Bella Ciao” – Răspuns: Bella Ciao, Manu Pilas",
+    "artist": "Manu Pilas",
+    "titlu": "Bella Ciao",
+    "youtubeId": "9ao4FEaDGhQ",
+    "youtube": "9ao4FEaDGhQ",
+    "startSeconds": 32,
+    "youtubeStart": 32,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F106",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Volare (Nel blu dipinto di blu)” – Răspuns: Volare (Nel blu dipinto di blu), Gipsy Kings",
+    "artist": "Gipsy Kings",
+    "titlu": "Volare (Nel blu dipinto di blu)",
+    "youtubeId": "X8TOhb_4jU0",
+    "youtube": "X8TOhb_4jU0",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F107",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Felicità” – Răspuns: Felicità, Al Bano & Romina Power",
+    "artist": "Al Bano & Romina Power",
+    "titlu": "Felicità",
+    "youtubeId": "xUj-lfx6vbo",
+    "youtube": "xUj-lfx6vbo",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F108",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Sarà perché ti amo” – Răspuns: Sarà perché ti amo, Ricchi e Poveri",
+    "artist": "Ricchi e Poveri",
+    "titlu": "Sarà perché ti amo",
+    "youtubeId": "Nn1IeHL5DHY",
+    "youtube": "Nn1IeHL5DHY",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F109",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Bamboléo” – Răspuns: Bamboléo, Gipsy Kings",
+    "artist": "Gipsy Kings",
+    "titlu": "Bamboléo",
+    "youtubeId": "ZKfHt-AVR48",
+    "youtube": "ZKfHt-AVR48",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F110",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„La Bamba” – Răspuns: La Bamba, Los Lobos",
+    "artist": "Los Lobos",
+    "titlu": "La Bamba",
+    "youtubeId": "nLAWPrCUQQ0",
+    "youtube": "nLAWPrCUQQ0",
+    "startSeconds": 22,
+    "youtubeStart": 22,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F111",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Ai Se Eu Te Pego” – Răspuns: Ai Se Eu Te Pego, Michel Teló",
+    "artist": "Michel Teló",
+    "titlu": "Ai Se Eu Te Pego",
+    "youtubeId": "hcm55lU9knw",
+    "youtube": "hcm55lU9knw",
+    "startSeconds": 30,
+    "youtubeStart": 30,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F112",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Danza Kuduro” – Răspuns: Danza Kuduro, Don Omar feat. Lucenzo",
+    "artist": "Don Omar feat. Lucenzo",
+    "titlu": "Danza Kuduro",
+    "youtubeId": "7zp1TbLFPp8",
+    "youtube": "7zp1TbLFPp8",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F113",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Opa Opa” – Răspuns: Opa Opa, Antique",
+    "artist": "Antique",
+    "titlu": "Opa Opa",
+    "youtubeId": "Mn-gCbCiDes",
+    "youtube": "Mn-gCbCiDes",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F114",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Kalinka” – Răspuns: Kalinka, Red Army Choir",
+    "artist": "Red Army Choir",
+    "titlu": "Kalinka",
+    "youtubeId": "oCc7ySI9YMw",
+    "youtube": "oCc7ySI9YMw",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Balcanică, Grecească, Latino & Internațional Non-Englez"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F115",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Turbofin” – Răspuns: Turbofin, Grasu XXL",
+    "artist": "Grasu XXL",
+    "titlu": "Turbofin",
+    "youtubeId": "IZlJ61N3wHI",
+    "youtube": "IZlJ61N3wHI",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F116",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Locul potrivit” – Răspuns: Locul potrivit, Guess Who",
+    "artist": "Guess Who",
+    "titlu": "Locul potrivit",
+    "youtubeId": "S5JBFYLII4g",
+    "youtube": "S5JBFYLII4g",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F117",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Undeva în Balkani” – Răspuns: Undeva în Balkani, Puya feat. George Hora",
+    "artist": "Puya feat. George Hora",
+    "titlu": "Undeva în Balkani",
+    "youtubeId": "rvhqsqmzm20",
+    "youtube": "rvhqsqmzm20",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F118",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Dă-i foale” – Răspuns: Dă-i foale, Subcarpați",
+    "artist": "Subcarpați",
+    "titlu": "Dă-i foale",
+    "youtubeId": "_OkPq67c3ik",
+    "youtube": "_OkPq67c3ik",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F119",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„The Fresh Prince of Bel-Air” – Răspuns: The Fresh Prince of Bel-Air, Will Smith",
+    "artist": "Will Smith",
+    "titlu": "The Fresh Prince of Bel-Air",
+    "youtubeId": "1nCqRmx3Dnw",
+    "youtube": "1nCqRmx3Dnw",
+    "startSeconds": 12,
+    "youtubeStart": 12,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F120",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Gettin' Jiggy Wit It” – Răspuns: Gettin' Jiggy Wit It, Will Smith",
+    "artist": "Will Smith",
+    "titlu": "Gettin' Jiggy Wit It",
+    "youtubeId": "3JcmQONgXJM",
+    "youtube": "3JcmQONgXJM",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F121",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„I Gotta Feeling” – Răspuns: I Gotta Feeling, Black Eyed Peas",
+    "artist": "Black Eyed Peas",
+    "titlu": "I Gotta Feeling",
+    "youtubeId": "uSD4vsh1zDA",
+    "youtube": "uSD4vsh1zDA",
+    "startSeconds": 55,
+    "youtubeStart": 55,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F122",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Pump It” – Răspuns: Pump It, Black Eyed Peas",
+    "artist": "Black Eyed Peas",
+    "titlu": "Pump It",
+    "youtubeId": "ZaI2IlHwmgQ",
+    "youtube": "ZaI2IlHwmgQ",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F123",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Hey Ya!” – Răspuns: Hey Ya!, OutKast",
+    "artist": "OutKast",
+    "titlu": "Hey Ya!",
+    "youtubeId": "PWgvGjAhvIw",
+    "youtube": "PWgvGjAhvIw",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F124",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„It's Tricky” – Răspuns: It's Tricky, Run-DMC",
+    "artist": "Run-DMC",
+    "titlu": "It's Tricky",
+    "youtubeId": "l-O5IHVhWj0",
+    "youtube": "l-O5IHVhWj0",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F125",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Jump” – Răspuns: Jump, Kris Kross",
+    "artist": "Kris Kross",
+    "titlu": "Jump",
+    "youtubeId": "010KyIQjkTk",
+    "youtube": "010KyIQjkTk",
+    "startSeconds": 28,
+    "youtubeStart": 28,
+    "note": "Hip-Hop / Rap Curat"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F126",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Nothing Else Matters” – Răspuns: Nothing Else Matters, Metallica",
+    "artist": "Metallica",
+    "titlu": "Nothing Else Matters",
+    "youtubeId": "tAGnKpE4NCI",
+    "youtube": "tAGnKpE4NCI",
+    "startSeconds": 65,
+    "youtubeStart": 65,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F127",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Livin' on a Prayer” – Răspuns: Livin' on a Prayer, Bon Jovi",
+    "artist": "Bon Jovi",
+    "titlu": "Livin' on a Prayer",
+    "youtubeId": "lDK9QqIzhwk",
+    "youtube": "lDK9QqIzhwk",
+    "startSeconds": 72,
+    "youtubeStart": 72,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F128",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„The Final Countdown” – Răspuns: The Final Countdown, Europe",
+    "artist": "Europe",
+    "titlu": "The Final Countdown",
+    "youtubeId": "9jK-NcRmVcw",
+    "youtube": "9jK-NcRmVcw",
+    "startSeconds": 65,
+    "youtubeStart": 65,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F129",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Thunderstruck” – Răspuns: Thunderstruck, AC/DC",
+    "artist": "AC/DC",
+    "titlu": "Thunderstruck",
+    "youtubeId": "v2AC41dglnM",
+    "youtube": "v2AC41dglnM",
+    "startSeconds": 30,
+    "youtubeStart": 30,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F130",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Eye of the Tiger” – Răspuns: Eye of the Tiger, Survivor",
+    "artist": "Survivor",
+    "titlu": "Eye of the Tiger",
+    "youtubeId": "btPJPFnesV4",
+    "youtube": "btPJPFnesV4",
+    "startSeconds": 52,
+    "youtubeStart": 52,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F131",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Sweet Child O' Mine” – Răspuns: Sweet Child O' Mine, Guns N' Roses",
+    "artist": "Guns N' Roses",
+    "titlu": "Sweet Child O' Mine",
+    "youtubeId": "1w7OgIMMRc4",
+    "youtube": "1w7OgIMMRc4",
+    "startSeconds": 60,
+    "youtubeStart": 60,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F132",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Wind of Change” – Răspuns: Wind of Change, Scorpions",
+    "artist": "Scorpions",
+    "titlu": "Wind of Change",
+    "youtubeId": "n4RjJKxsamQ",
+    "youtube": "n4RjJKxsamQ",
+    "startSeconds": 55,
+    "youtubeStart": 55,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F133",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„I Love Rock 'n' Roll” – Răspuns: I Love Rock 'n' Roll, Joan Jett & The Blackhearts",
+    "artist": "Joan Jett & The Blackhearts",
+    "titlu": "I Love Rock 'n' Roll",
+    "youtubeId": "wMsazR6Tnf8",
+    "youtube": "wMsazR6Tnf8",
+    "startSeconds": 30,
+    "youtubeStart": 30,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F134",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„We're Not Gonna Take It” – Răspuns: We're Not Gonna Take It, Twisted Sister",
+    "artist": "Twisted Sister",
+    "titlu": "We're Not Gonna Take It",
+    "youtubeId": "4xmckWVPRaI",
+    "youtube": "4xmckWVPRaI",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F135",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„We Are the Champions” – Răspuns: We Are the Champions, Queen",
+    "artist": "Queen",
+    "titlu": "We Are the Champions",
+    "youtubeId": "04854XqcfCY",
+    "youtube": "04854XqcfCY",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F136",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Andrii Popa” – Răspuns: Andrii Popa, Phoenix",
+    "artist": "Phoenix",
+    "titlu": "Andrii Popa",
+    "youtubeId": "6anKBcEKSho",
+    "youtube": "6anKBcEKSho",
+    "startSeconds": 28,
+    "youtubeStart": 28,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F137",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Nunta” – Răspuns: Nunta, Phoenix",
+    "artist": "Phoenix",
+    "titlu": "Nunta",
+    "youtubeId": "4Hs1ByGX3sU",
+    "youtube": "4Hs1ByGX3sU",
+    "startSeconds": 35,
+    "youtubeStart": 35,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F138",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Basul și cu toba mare” – Răspuns: Basul și cu toba mare, Vița de Vie",
+    "artist": "Vița de Vie",
+    "titlu": "Basul și cu toba mare",
+    "youtubeId": "cV6eges3USQ",
+    "youtube": "cV6eges3USQ",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Rock / Metal / Retro 80s–90s"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F139",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Du-mă acasă, măi tramvai” – Răspuns: Du-mă acasă, măi tramvai, Gică Petrescu",
+    "artist": "Gică Petrescu",
+    "titlu": "Du-mă acasă, măi tramvai",
+    "youtubeId": "vwoMxIdvVV8",
+    "youtube": "vwoMxIdvVV8",
+    "startSeconds": 28,
+    "youtubeStart": 28,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F140",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Vrei să ne-ntâlnim sâmbătă seară” – Răspuns: Vrei să ne-ntâlnim sâmbătă seară, Gică Petrescu",
+    "artist": "Gică Petrescu",
+    "titlu": "Vrei să ne-ntâlnim sâmbătă seară",
+    "youtubeId": "EGY591UC50w",
+    "youtube": "EGY591UC50w",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F141",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Drumurile noastre” – Răspuns: Drumurile noastre, Dan Spătaru",
+    "artist": "Dan Spătaru",
+    "titlu": "Drumurile noastre",
+    "youtubeId": "NFXm8PMqCNE",
+    "youtube": "NFXm8PMqCNE",
+    "startSeconds": 42,
+    "youtubeStart": 42,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F142",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Țărăncuță, țărăncuță” – Răspuns: Țărăncuță, țărăncuță, Dan Spătaru",
+    "artist": "Dan Spătaru",
+    "titlu": "Țărăncuță, țărăncuță",
+    "youtubeId": "mlr5-w2mf10",
+    "youtube": "mlr5-w2mf10",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F143",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Largo al factotum (Figaro!)” – Răspuns: Largo al factotum (Figaro!), Gioachino Rossini",
+    "artist": "Gioachino Rossini",
+    "titlu": "Largo al factotum (Figaro!)",
+    "youtubeId": "-bhlWgyjEQs",
+    "youtube": "-bhlWgyjEQs",
+    "startSeconds": 55,
+    "youtubeStart": 55,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F144",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„La donna è mobile (Rigoletto)” – Răspuns: La donna è mobile (Rigoletto), Giuseppe Verdi",
+    "artist": "Giuseppe Verdi",
+    "titlu": "La donna è mobile (Rigoletto)",
+    "youtubeId": "xCFEk6Y8TmM",
+    "youtube": "xCFEk6Y8TmM",
+    "startSeconds": 20,
+    "youtubeStart": 20,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F145",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Nessun dorma (Turandot)” – Răspuns: Nessun dorma (Turandot), Giacomo Puccini",
+    "artist": "Giacomo Puccini",
+    "titlu": "Nessun dorma (Turandot)",
+    "youtubeId": "cWc7vYjgnTs",
+    "youtube": "cWc7vYjgnTs",
+    "startSeconds": 130,
+    "youtubeStart": 130,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F146",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Habanera (Carmen)” – Răspuns: Habanera (Carmen), Georges Bizet",
+    "artist": "Georges Bizet",
+    "titlu": "Habanera (Carmen)",
+    "youtubeId": "EseMHr6VEM0",
+    "youtube": "EseMHr6VEM0",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F147",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Aria Reginei Nopții (Flautul fermecat)” – Răspuns: Aria Reginei Nopții (Flautul fermecat), Wolfgang Amadeus Mozart",
+    "artist": "Wolfgang Amadeus Mozart",
+    "titlu": "Aria Reginei Nopții (Flautul fermecat)",
+    "youtubeId": "YuBeBjqKSGQ",
+    "youtube": "YuBeBjqKSGQ",
+    "startSeconds": 38,
+    "youtubeStart": 38,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F148",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Funiculì, Funiculà” – Răspuns: Funiculì, Funiculà, Luigi Denza",
+    "artist": "Luigi Denza",
+    "titlu": "Funiculì, Funiculà",
+    "youtubeId": "f5d86xl4qHg",
+    "youtube": "f5d86xl4qHg",
+    "startSeconds": 25,
+    "youtubeStart": 25,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F149",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Copacul” – Răspuns: Copacul, Aurelian Andreescu",
+    "artist": "Aurelian Andreescu",
+    "titlu": "Copacul",
+    "youtubeId": "8n4dv-pksyk",
+    "youtube": "8n4dv-pksyk",
+    "startSeconds": 45,
+    "youtubeStart": 45,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  },
+  {
+    "serie": "ADICĂ! v1",
+    "nr": "F150",
+    "tip": "A",
+    "mod": "FREDONEAZĂ",
+    "text": "„Let It Go” – Răspuns: Let It Go, Idina Menzel (Frozen)",
+    "artist": "Idina Menzel (Frozen)",
+    "titlu": "Let It Go",
+    "youtubeId": "OWdWUzH6vEA",
+    "youtube": "OWdWUzH6vEA",
+    "startSeconds": 58,
+    "youtubeStart": 58,
+    "note": "Operă, Operetă, Șlagăre Clasice & Desene Animate"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "adica",
+  "version": "1.0.0",
+  "description": "ADICĂ! – Arena distracției (joc local pentru toată familia, v1)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.22.3",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.4"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}

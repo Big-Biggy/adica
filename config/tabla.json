@@ -1,0 +1,783 @@
+{
+  "_info": "Coordonate (px) ale centrului fiecărei pătrățele pe arena-48.png (1920×1080), varianta ADICĂ! (pentru toată familia). START (0) e albastru închis; FINISH (48) e alb. Pătrățelele 1–47: 10 FREDONEAZĂ, 9 MIMEAZĂ, 9 DESENEAZĂ, 9 EXPLICĂ (galben/alb alternant), 5 ALEGE TU (albastru), 5 TOȚI JOACĂ (roșu). „cutie” = dreptunghiul pătrățelei (x0,y0,x1,y1).",
+  "imagine": {
+    "fisier": "arena-48.png",
+    "latime": 1920,
+    "inaltime": 1080
+  },
+  "tabela": {
+    "scor": {
+      "x": 1435,
+      "y": 133,
+      "patch": [
+        1368,
+        103,
+        1502,
+        163
+      ]
+    },
+    "tura": {
+      "x": 1599,
+      "y": 132,
+      "patch": [
+        1556,
+        103,
+        1644,
+        161
+      ]
+    },
+    "timp": {
+      "x": 1782,
+      "y": 133,
+      "patch": [
+        1703,
+        103,
+        1864,
+        161
+      ]
+    }
+  },
+  "start": {
+    "x": 148,
+    "y": 292,
+    "latime": 205,
+    "inaltime": 92
+  },
+  "patratele": [
+    {
+      "nr": 0,
+      "eticheta": "START",
+      "x": 148,
+      "y": 292,
+      "culoare": "ALBASTRU",
+      "iconita": null,
+      "cutie": [
+        43,
+        233,
+        262,
+        353
+      ],
+      "categorie": null
+    },
+    {
+      "nr": 1,
+      "eticheta": "1",
+      "x": 375,
+      "y": 291,
+      "culoare": "GALBEN",
+      "iconita": "MIMEAZĂ",
+      "cutie": [
+        265,
+        235,
+        484,
+        350
+      ],
+      "categorie": "MIMEAZĂ"
+    },
+    {
+      "nr": 2,
+      "eticheta": "2",
+      "x": 562,
+      "y": 286,
+      "culoare": "ALB",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        478,
+        238,
+        646,
+        334
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 3,
+      "eticheta": "3",
+      "x": 736,
+      "y": 290,
+      "culoare": "GALBEN",
+      "iconita": "DESENEAZĂ",
+      "cutie": [
+        642,
+        236,
+        829,
+        343
+      ],
+      "categorie": "DESENEAZĂ"
+    },
+    {
+      "nr": 4,
+      "eticheta": "4",
+      "x": 917,
+      "y": 286,
+      "culoare": "ALB",
+      "iconita": "EXPLICĂ",
+      "cutie": [
+        824,
+        235,
+        1010,
+        338
+      ],
+      "categorie": "EXPLICĂ"
+    },
+    {
+      "nr": 5,
+      "eticheta": "5",
+      "x": 1117,
+      "y": 282,
+      "culoare": "ALBASTRU",
+      "iconita": "ALEGE TU",
+      "cutie": [
+        1009,
+        225,
+        1224,
+        337
+      ],
+      "categorie": "ALEGE TU"
+    },
+    {
+      "nr": 6,
+      "eticheta": "6",
+      "x": 1332,
+      "y": 278,
+      "culoare": "GALBEN",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        1221,
+        219,
+        1442,
+        333
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 7,
+      "eticheta": "7",
+      "x": 1540,
+      "y": 278,
+      "culoare": "ALB",
+      "iconita": "MIMEAZĂ",
+      "cutie": [
+        1438,
+        216,
+        1658,
+        330
+      ],
+      "categorie": "MIMEAZĂ"
+    },
+    {
+      "nr": 8,
+      "eticheta": "8",
+      "x": 1765,
+      "y": 275,
+      "culoare": "ROSU",
+      "iconita": "TOȚI JOACĂ",
+      "cutie": [
+        1654,
+        210,
+        1858,
+        326
+      ],
+      "categorie": "TOȚI JOACĂ"
+    },
+    {
+      "nr": 9,
+      "eticheta": "9",
+      "x": 1765,
+      "y": 385,
+      "culoare": "GALBEN",
+      "iconita": "DESENEAZĂ",
+      "cutie": [
+        1639,
+        318,
+        1889,
+        449
+      ],
+      "categorie": "DESENEAZĂ"
+    },
+    {
+      "nr": 10,
+      "eticheta": "10",
+      "x": 1527,
+      "y": 389,
+      "culoare": "ALB",
+      "iconita": "EXPLICĂ",
+      "cutie": [
+        1417,
+        329,
+        1641,
+        444
+      ],
+      "categorie": "EXPLICĂ"
+    },
+    {
+      "nr": 11,
+      "eticheta": "11",
+      "x": 1303,
+      "y": 385,
+      "culoare": "GALBEN",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        1187,
+        329,
+        1418,
+        441
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 12,
+      "eticheta": "12",
+      "x": 1077,
+      "y": 391,
+      "culoare": "ALB",
+      "iconita": "MIMEAZĂ",
+      "cutie": [
+        961,
+        338,
+        1189,
+        443
+      ],
+      "categorie": "MIMEAZĂ"
+    },
+    {
+      "nr": 13,
+      "eticheta": "13",
+      "x": 837,
+      "y": 393,
+      "culoare": "ALBASTRU",
+      "iconita": "ALEGE TU",
+      "cutie": [
+        717,
+        333,
+        957,
+        450
+      ],
+      "categorie": "ALEGE TU"
+    },
+    {
+      "nr": 14,
+      "eticheta": "14",
+      "x": 600,
+      "y": 393,
+      "culoare": "GALBEN",
+      "iconita": "DESENEAZĂ",
+      "cutie": [
+        486,
+        342,
+        714,
+        443
+      ],
+      "categorie": "DESENEAZĂ"
+    },
+    {
+      "nr": 15,
+      "eticheta": "15",
+      "x": 379,
+      "y": 394,
+      "culoare": "ALB",
+      "iconita": "EXPLICĂ",
+      "cutie": [
+        274,
+        342,
+        485,
+        446
+      ],
+      "categorie": "EXPLICĂ"
+    },
+    {
+      "nr": 16,
+      "eticheta": "16",
+      "x": 157,
+      "y": 397,
+      "culoare": "GALBEN",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        38,
+        352,
+        275,
+        461
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 17,
+      "eticheta": "17",
+      "x": 154,
+      "y": 502,
+      "culoare": "ALB",
+      "iconita": "MIMEAZĂ",
+      "cutie": [
+        42,
+        442,
+        263,
+        559
+      ],
+      "categorie": "MIMEAZĂ"
+    },
+    {
+      "nr": 18,
+      "eticheta": "18",
+      "x": 378,
+      "y": 494,
+      "culoare": "ROSU",
+      "iconita": "TOȚI JOACĂ",
+      "cutie": [
+        269,
+        443,
+        488,
+        551
+      ],
+      "categorie": "TOȚI JOACĂ"
+    },
+    {
+      "nr": 19,
+      "eticheta": "19",
+      "x": 605,
+      "y": 499,
+      "culoare": "GALBEN",
+      "iconita": "DESENEAZĂ",
+      "cutie": [
+        482,
+        446,
+        724,
+        555
+      ],
+      "categorie": "DESENEAZĂ"
+    },
+    {
+      "nr": 20,
+      "eticheta": "20",
+      "x": 841,
+      "y": 497,
+      "culoare": "ALB",
+      "iconita": "EXPLICĂ",
+      "cutie": [
+        723,
+        444,
+        957,
+        550
+      ],
+      "categorie": "EXPLICĂ"
+    },
+    {
+      "nr": 21,
+      "eticheta": "21",
+      "x": 1080,
+      "y": 494,
+      "culoare": "ALBASTRU",
+      "iconita": "ALEGE TU",
+      "cutie": [
+        962,
+        440,
+        1205,
+        548
+      ],
+      "categorie": "ALEGE TU"
+    },
+    {
+      "nr": 22,
+      "eticheta": "22",
+      "x": 1317,
+      "y": 494,
+      "culoare": "GALBEN",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        1197,
+        442,
+        1443,
+        552
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 23,
+      "eticheta": "23",
+      "x": 1542,
+      "y": 498,
+      "culoare": "ALB",
+      "iconita": "MIMEAZĂ",
+      "cutie": [
+        1433,
+        444,
+        1649,
+        554
+      ],
+      "categorie": "MIMEAZĂ"
+    },
+    {
+      "nr": 24,
+      "eticheta": "24",
+      "x": 1765,
+      "y": 499,
+      "culoare": "GALBEN",
+      "iconita": "DESENEAZĂ",
+      "cutie": [
+        1653,
+        448,
+        1877,
+        550
+      ],
+      "categorie": "DESENEAZĂ"
+    },
+    {
+      "nr": 25,
+      "eticheta": "25",
+      "x": 1763,
+      "y": 593,
+      "culoare": "ALB",
+      "iconita": "EXPLICĂ",
+      "cutie": [
+        1647,
+        547,
+        1879,
+        650
+      ],
+      "categorie": "EXPLICĂ"
+    },
+    {
+      "nr": 26,
+      "eticheta": "26",
+      "x": 1535,
+      "y": 605,
+      "culoare": "GALBEN",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        1421,
+        553,
+        1648,
+        657
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 27,
+      "eticheta": "27",
+      "x": 1309,
+      "y": 599,
+      "culoare": "ROSU",
+      "iconita": "TOȚI JOACĂ",
+      "cutie": [
+        1195,
+        551,
+        1421,
+        649
+      ],
+      "categorie": "TOȚI JOACĂ"
+    },
+    {
+      "nr": 28,
+      "eticheta": "28",
+      "x": 1079,
+      "y": 595,
+      "culoare": "ALB",
+      "iconita": "MIMEAZĂ",
+      "cutie": [
+        964,
+        548,
+        1193,
+        654
+      ],
+      "categorie": "MIMEAZĂ"
+    },
+    {
+      "nr": 29,
+      "eticheta": "29",
+      "x": 846,
+      "y": 602,
+      "culoare": "GALBEN",
+      "iconita": "DESENEAZĂ",
+      "cutie": [
+        730,
+        551,
+        960,
+        651
+      ],
+      "categorie": "DESENEAZĂ"
+    },
+    {
+      "nr": 30,
+      "eticheta": "30",
+      "x": 612,
+      "y": 605,
+      "culoare": "ALBASTRU",
+      "iconita": "ALEGE TU",
+      "cutie": [
+        495,
+        554,
+        729,
+        654
+      ],
+      "categorie": "ALEGE TU"
+    },
+    {
+      "nr": 31,
+      "eticheta": "31",
+      "x": 380,
+      "y": 595,
+      "culoare": "ALB",
+      "iconita": "EXPLICĂ",
+      "cutie": [
+        263,
+        547,
+        496,
+        647
+      ],
+      "categorie": "EXPLICĂ"
+    },
+    {
+      "nr": 32,
+      "eticheta": "32",
+      "x": 148,
+      "y": 604,
+      "culoare": "GALBEN",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        38,
+        552,
+        255,
+        659
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 33,
+      "eticheta": "33",
+      "x": 146,
+      "y": 701,
+      "culoare": "ALB",
+      "iconita": "MIMEAZĂ",
+      "cutie": [
+        32,
+        650,
+        255,
+        755
+      ],
+      "categorie": "MIMEAZĂ"
+    },
+    {
+      "nr": 34,
+      "eticheta": "34",
+      "x": 382,
+      "y": 695,
+      "culoare": "GALBEN",
+      "iconita": "DESENEAZĂ",
+      "cutie": [
+        263,
+        651,
+        500,
+        754
+      ],
+      "categorie": "DESENEAZĂ"
+    },
+    {
+      "nr": 35,
+      "eticheta": "35",
+      "x": 615,
+      "y": 699,
+      "culoare": "ALB",
+      "iconita": "EXPLICĂ",
+      "cutie": [
+        497,
+        650,
+        733,
+        746
+      ],
+      "categorie": "EXPLICĂ"
+    },
+    {
+      "nr": 36,
+      "eticheta": "36",
+      "x": 846,
+      "y": 705,
+      "culoare": "ROSU",
+      "iconita": "TOȚI JOACĂ",
+      "cutie": [
+        731,
+        656,
+        958,
+        751
+      ],
+      "categorie": "TOȚI JOACĂ"
+    },
+    {
+      "nr": 37,
+      "eticheta": "37",
+      "x": 1079,
+      "y": 697,
+      "culoare": "GALBEN",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        961,
+        650,
+        1195,
+        757
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 38,
+      "eticheta": "38",
+      "x": 1309,
+      "y": 705,
+      "culoare": "ALB",
+      "iconita": "MIMEAZĂ",
+      "cutie": [
+        1197,
+        656,
+        1420,
+        749
+      ],
+      "categorie": "MIMEAZĂ"
+    },
+    {
+      "nr": 39,
+      "eticheta": "39",
+      "x": 1536,
+      "y": 705,
+      "culoare": "GALBEN",
+      "iconita": "DESENEAZĂ",
+      "cutie": [
+        1424,
+        658,
+        1651,
+        755
+      ],
+      "categorie": "DESENEAZĂ"
+    },
+    {
+      "nr": 40,
+      "eticheta": "40",
+      "x": 1770,
+      "y": 695,
+      "culoare": "ALBASTRU",
+      "iconita": "ALEGE TU",
+      "cutie": [
+        1652,
+        649,
+        1886,
+        749
+      ],
+      "categorie": "ALEGE TU"
+    },
+    {
+      "nr": 41,
+      "eticheta": "41",
+      "x": 1770,
+      "y": 790,
+      "culoare": "ALB",
+      "iconita": "EXPLICĂ",
+      "cutie": [
+        1651,
+        743,
+        1890,
+        857
+      ],
+      "categorie": "EXPLICĂ"
+    },
+    {
+      "nr": 42,
+      "eticheta": "42",
+      "x": 1539,
+      "y": 806,
+      "culoare": "GALBEN",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        1429,
+        756,
+        1650,
+        857
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 43,
+      "eticheta": "43",
+      "x": 1298,
+      "y": 795,
+      "culoare": "ALB",
+      "iconita": "MIMEAZĂ",
+      "cutie": [
+        1184,
+        744,
+        1427,
+        855
+      ],
+      "categorie": "MIMEAZĂ"
+    },
+    {
+      "nr": 44,
+      "eticheta": "44",
+      "x": 1074,
+      "y": 804,
+      "culoare": "GALBEN",
+      "iconita": "DESENEAZĂ",
+      "cutie": [
+        959,
+        758,
+        1185,
+        852
+      ],
+      "categorie": "DESENEAZĂ"
+    },
+    {
+      "nr": 45,
+      "eticheta": "45",
+      "x": 845,
+      "y": 800,
+      "culoare": "ROSU",
+      "iconita": "TOȚI JOACĂ",
+      "cutie": [
+        729,
+        751,
+        959,
+        849
+      ],
+      "categorie": "TOȚI JOACĂ"
+    },
+    {
+      "nr": 46,
+      "eticheta": "46",
+      "x": 616,
+      "y": 790,
+      "culoare": "ALB",
+      "iconita": "EXPLICĂ",
+      "cutie": [
+        499,
+        748,
+        732,
+        846
+      ],
+      "categorie": "EXPLICĂ"
+    },
+    {
+      "nr": 47,
+      "eticheta": "47",
+      "x": 380,
+      "y": 799,
+      "culoare": "GALBEN",
+      "iconita": "FREDONEAZĂ",
+      "cutie": [
+        263,
+        747,
+        496,
+        859
+      ],
+      "categorie": "FREDONEAZĂ"
+    },
+    {
+      "nr": 48,
+      "eticheta": "FINISH",
+      "x": 147,
+      "y": 810,
+      "culoare": "ALB",
+      "iconita": null,
+      "cutie": [
+        30,
+        744,
+        257,
+        869
+      ],
+      "categorie": null
+    }
+  ]
+}
